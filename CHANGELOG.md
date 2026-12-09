@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.11
+
+### Fixed
+- Resolve DSH 0.2.x Session workspace from immutable `session.header.cwd` via shared `sessionWorkspace(session)` helper, fixing `test_pilot_run` workspace verification errors and automatic `sessionCwd` fallback (#64, credit: @arocy2-cell via GitHub PR #1).
+
 ## 0.1.10
 
 ### Added
