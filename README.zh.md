@@ -113,6 +113,7 @@ dsh plugin --profile web add @goodandready/dsh-test-pilot
 打开“设置 → 插件 → 插件设置”并展开 Test Pilot，
 即可编辑自动运行、runner 默认值、workspace 规则、运行范围、超时和输出上限。
 Test Pilot 需要 DSH filesystem、subprocess、tools、settings 服务，以及 dsh-home-paths 和 dsh-atomic-write 核心包。
+自 0.1.12 起目标内核为 DSH 0.3.0-rc.1：DSH peer 范围接受 `>=0.3.0-alpha.1 <0.4.0-0`，CI 保持 `npm audit --omit=dev` 干净。
 
 ## 配置
 

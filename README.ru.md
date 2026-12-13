@@ -124,6 +124,8 @@ dsh plugin --profile web add @goodandready/dsh-test-pilot
 и раскройте Test Pilot: там настраиваются автозапуск, runners, правила workspace,
 область прогона, timeout и лимит вывода. Нужны сервисы DSH filesystem, subprocess,
 tools и settings, а также core-пакеты dsh-home-paths и dsh-atomic-write.
+С версии 0.1.12 целевое ядро — DSH 0.3.0-rc.1: диапазоны DSH-пиров
+принимают `>=0.3.0-alpha.1 <0.4.0-0`, а CI держит `npm audit --omit=dev` чистым.
 
 ## Конфигурация
 

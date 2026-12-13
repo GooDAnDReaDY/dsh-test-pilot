@@ -127,7 +127,9 @@ Open Settings → Plugins →
 Plugin settings and expand Test Pilot to edit automatic runs, runner defaults,
 workspace rules, run scope, timeout and output limits. The package needs the DSH
 filesystem, subprocess, tools and settings services, plus the dsh-home-paths and
-dsh-atomic-write core packages.
+dsh-atomic-write core packages. Since 0.1.12 the runtime target is DSH
+0.3.0-rc.1: DSH peer ranges accept `>=0.3.0-alpha.1 <0.4.0-0`, and CI keeps
+`npm audit --omit=dev` clean.
 
 ## Configuration
 

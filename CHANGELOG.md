@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.12
+
+### Fixed
+- Resolve `writeFileAtomic` and `withFileLock` strictly by the actual `@deepseek-ai/dsh-atomic-write` exports instead of `||=` on a possibly missing symbol, so persistence never enables itself ahead of a guaranteed `TypeError`. A missing lock degrades to in-process serialization with a visible warning that names the symbol; a missing writer disables persistence with a named error (#67).
+- Move every DSH peer range to `>=0.3.0-alpha.1 <0.4.0-0`, pin the 0.3.0-rc.1 core in tests and regenerate the lockfile, removing the stale 0.1.2-rc.1 peer tree and its vulnerable `ws@8.21.3` (#68, #69).
+
+### Added
+- CI workflow that runs `npm ci`, `npm audit --omit=dev --audit-level=high` and the test suite on Node 22 and 24, plus manifest gates: every peer must be used by code or an injected service and every DSH peer range must accept 0.3.0-rc.1 (#68, #69).
+- Integration test against the real `@deepseek-ai/dsh-atomic-write@0.3.0-rc.1` that writes a state file, restarts persistence and restores the workspace outcome (#67).
+
 ## 0.1.11
 
 ### Fixed
