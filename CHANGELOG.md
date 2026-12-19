@@ -1,4 +1,9 @@
 # Changelog
+## 0.1.13 (2026-12-19)
+
+- Compatibility (#72): added engines.dsh with explicit 0.3 arm.
+- Hygiene (#71): replaced silent void-catch blocks with noteSuppressed debug logging.
+
 
 ## 0.1.12
 
